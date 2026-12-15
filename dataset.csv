@@ -1,0 +1,100 @@
+id,email,email_sha256,group,truth,confidence,scored,note
+r001,security@google.com,3d541ee525b9bc3fbfd074433097bcfdb523ebd7346143f6d1960c0822345898,google_workspace,valid,high,yes,security.txt / vendor docs
+r002,security@mozilla.org,315df1c6c1242b4e86057c3e473609f32d983368192551ca6a85552208f1785c,google_workspace,valid,high,yes,security.txt / vendor docs
+r003,security@shopify.com,40869b469b06f68f92eec21f87cfcae8354f562547f6b3c477456bebf099f3a8,google_workspace,valid,high,yes,security.txt / vendor docs
+r004,security@docker.com,970f71fb91b3defe64e3ee7755ba030675acaf51c6b242c18db48c821d446be4,google_workspace,valid,high,yes,security.txt / vendor docs
+r005,security@digitalocean.com,11d447caea5121425478c2e29eaab11a7aafa110607f8152c307ff931e4d5ea9,google_workspace,valid,high,yes,security.txt / vendor docs
+r006,security@intercom.com,09d03b8884ead20ccd622afb35175782731c4d9309f0bd1856e0e7bc40e54c43,google_workspace,valid,high,yes,security.txt / vendor docs
+r007,support@stripe.com,ea208f087cdf73d6eb0369f71ee9ea075564c4856c8ea3523296fc5437d4b9f5,google_workspace,valid,high,yes,security.txt / vendor docs
+r008,security@stripe.com,e06ac04f02418a19470fa173b1bc42fe444785d64a025a1345c99f661dafc9fa,google_workspace,valid,high,yes,security.txt / vendor docs
+r009,security-notifications@hubspot.com,5c6e2b65597c25443dec5cdf63d73541b3f12faae9dd7714d0027ff6d0baf70b,google_workspace,valid,high,yes,security.txt / vendor docs
+r010,secure@microsoft.com,81a1262953b76808e4ee815b484350eff2cc08982ae41d5e685f0ca95f0291c7,m365,valid,high,yes,security.txt / vendor docs
+r011,security@ethz.ch,18a27c815b30ceb24e334de5b7df64f083eb6c22fac8a262d61004b46f0d621c,m365,valid,high,yes,security.txt / vendor docs
+r012,abuse@tudelft.nl,9dd51656f16f1039f5955823328c2ffeaf2e00bae6e4330a1213f7118b96f719,m365,valid,high,yes,security.txt / vendor docs
+r013,productsecurity@philips.com,163686fe451e18372be5caf87e5762dce150f264436e854170a33e526f074317,m365,valid,high,yes,security.txt / vendor docs
+r014,security@ncsc.gov.uk,f2d7090c78f5c4421ccacfdba35c651ce5cd80cd230385c3fbfdc71d87ac09a2,m365,valid,high,yes,security.txt / vendor docs
+r015,psirt@nvidia.com,444d229a74276aae5f9a5cdfd97c1f97af0b2eedcca9930861c19dff24f0498a,m365,valid,high,yes,security.txt / vendor docs
+r016,psirt@amd.com,45d3d4c11bdc7e213f1e0aba8055e3e1d49f6c557ce408d7ea7446292fa584ad,m365,valid,high,yes,security.txt / vendor docs
+r017,security@atlassian.com,a27d220c09d4b8ead19eb1bf29a133af0970587f6ec1f6a7d446489da0cb2d83,gateway_proofpoint,valid,high,yes,security.txt
+r018,security-reports@zoom.us,1c197f0bba6dcae06e319b886714b9822ce799c5577b0b13e4e2671f7f1ea62c,gateway_proofpoint,valid,high,yes,security.txt
+r019,security@okta.com,9d6b0d3f491dd166e3207fc4b0555293ae2ee5180d03085a7262bd1869a366ee,gateway_proofpoint,valid,high,yes,security.txt
+r020,security@yahooinc.com,e763b43feb590571fd0ffae73bef6f55d839a7d35ed3399096ed41d646e7582b,gateway_proofpoint,valid,high,yes,security.txt
+r021,support@veribulk.com,76cedb4aa57522354fbbbe6fce3edf62e317b5a97debc4b852611399b3f88c16,own_domain,valid,high,yes,mailbox operated by the benchmark author
+r022,listings@veribulk.com,c3305671d3c1475c25eb1f55c77cf8371afaaabfc4d7c642ce6037b434ce5e79,own_domain,valid,high,yes,mailbox operated by the benchmark author
+r023,j***@gmail.com,142d78e466cacab37c3751a6ba0d288ce40db609ce9c49617ea6b24665f1aa9c,gmail,valid,likely,no,"common short name, not scored"
+r024,d***@gmail.com,c925f0c486796b3da3c6e3b6fee4fb19735875c4c2851ed84c448500da11e874,gmail,valid,likely,no,"common short name, not scored"
+r025,m***@gmail.com,6d048debc02c91ae203c47de537b24b650528f0735ebfc703acde96872325983,gmail,valid,likely,no,"common short name, not scored"
+r026,j***@outlook.com,50d8da3026cfccb062dbb6748072d5c8557e868571a2f6085bb4f94f7f456db4,outlook_consumer,valid,likely,no,"common short name, not scored"
+r027,j***@hotmail.com,6ff18c0dc971d4250638cc0c178f79c70e15635a4d86eb7d617e21ae595e2be2,outlook_consumer,valid,likely,no,"common short name, not scored"
+r028,m***@hotmail.com,246a84478a123076bb195bb595c875d7de3898100c3028bd7c672751f36c3444,outlook_consumer,valid,likely,no,"common short name, not scored"
+r029,j***@yahoo.com,2f32c3c0790eb804973140e474eb520240f9e9ee13f7b41a1d3add72cb7ea1d9,yahoo,valid,likely,no,"common short name, not scored"
+r030,m***@yahoo.com,f765d474161e7b080fd5afcb7da3c40a61dd21e158df8cdfd029af581c2e05ee,yahoo,valid,likely,no,"common short name, not scored"
+r031,d***@yahoo.com,1cca0ce2b2ab8f4a7396dd0b9242c572560478d45c436d5a1e818caa3aca848b,yahoo,valid,likely,no,"common short name, not scored"
+r032,s***@yahoo.com,ab21ad665e0e1e8f9ef639681b42f5001d2401c95e21ba4528ff583b5614129f,yahoo,valid,likely,no,"common short name, not scored"
+r033,w8vqpm5i8kgk3o@bulko.io,cc711615183106899b3fb770bd6f278e7f9ef0543e5e7c7087cc6e71795b38ef,catch_all_control,catch_all,high,yes,accept-all control domain
+r034,n428knwc4o13hn@bulko.io,aae8cba27699874c8b743e774cb85e41371bf6e9e2c29e8ee72f57bf49ca0b3d,catch_all_control,catch_all,high,yes,accept-all control domain
+r035,q3dplq6ae96fxg@bulko.io,665f118c1563bc47f9291f2879751ed3fa87e9f44eb8defa04069f613a5e9165,catch_all_control,catch_all,high,yes,accept-all control domain
+r036,b0u162pu13nfs8@bulko.io,7a316e5e0191456099ad8f12540e8f45f6db5ddba9158f0c63585e6fe9eed46a,catch_all_control,catch_all,high,yes,accept-all control domain
+r037,q1l8rzoa863lad@wavstock.com,500608baeb71d1fba2f8c5fcea086f2c3c765592fbbea2214f8171d360dc181c,catch_all_control,catch_all,high,yes,accept-all control domain
+r038,nntuvnz8ziy47e@wavstock.com,f72a34cf99762927793b20ee68beb6f5515c3f651a7443c3a293fcf503ea39a0,catch_all_control,catch_all,high,yes,accept-all control domain
+r039,kxmbkfl4jdo3ux@wavstock.com,6591b02290baa59085a18403bd73a9e7a503e04d31f2ff21c798ebca3c2b5e16,catch_all_control,catch_all,high,yes,accept-all control domain
+r040,lcp4cxk8bcjjm4@gmail.com,e5deb07d85d494906c99d5ec3ca278ae411a97176d46ee03ed59e47927c84d16,gmail,invalid,high,yes,random local part
+r041,mwg41a6rv6lsxi@gmail.com,739a9c2a68d6c4ba7cbd5147cd9db0c2d469385d49e6c2f7d1914f8155bb8a70,gmail,invalid,high,yes,random local part
+r042,h7dnxjb208fzru@gmail.com,f800c75f1bbc6a475c26f65f3e5cace5128617ddf32d387bb4d960da3ee4c195,gmail,invalid,high,yes,random local part
+r043,qffr2lckxdklnf@gmail.com,ab62afd0c4198df921f1a98820b54001b308c8a344cfde0c18464fd987ce3173,gmail,invalid,high,yes,random local part
+r044,dqfzt9wynx9v3d@gmail.com,8a594e832ed837a4e60a9e17a41011ea343c70dae46d1ed7ec827d1d1a5906c1,gmail,invalid,high,yes,random local part
+r045,tawfegwtpwctvf@outlook.com,201bc336c99aa8fe22b711f9d0e58ef0e02c6ea0d3fa471c864f5bddb17b1d4c,outlook_consumer,invalid,high,yes,random local part
+r046,f***@outlook.com,f87ad8f01229661f3db3d6dd7d82a008db06b651557d4bb893264280fed94442,outlook_consumer,invalid,ambiguous,no,"random local part, ground truth ambiguous, not scored"
+r047,qxbhhfkycr5vwd@hotmail.com,b9d57b91bb8ef868983e3bf6a840d5ce4810b28e018dbbdf33a323e78d89762f,outlook_consumer,invalid,high,yes,random local part
+r048,w***@hotmail.com,372b518df93bb2d0b792d0595df8f1e9251d54ce6a5265d7e7c4781e444b2812,outlook_consumer,invalid,ambiguous,no,"random local part, ground truth ambiguous, not scored"
+r049,jgggprjvbhy4vg@yahoo.com,3dcef6f13318432cbd1868b23ef0f3284c83490cc6e5a516592199ce4e244897,yahoo,invalid,high,yes,random local part
+r050,marxikmpyac95z@yahoo.com,392697a8d3dfc7758989ee50c5fb2a0de5436e5aa6f5ff21ff37d8cfb3ed0d57,yahoo,invalid,high,yes,random local part
+r051,iqm8yglvvbnkys@yahoo.com,01b12e9c70772903c96bd9fa12ae7e6424d4745da6e2404244750279ad939265,yahoo,invalid,high,yes,random local part
+r052,kyp63b4kw4glno@yahoo.com,3f1139a58c9adb7f2e5591a2b5e12d12cd7603232072f3adb0ee295b8c287575,yahoo,invalid,high,yes,random local part
+r053,sfjumsw3myi243@aol.com,d53c69e6130badfe830301086b1d9b88a631f4aab1549414b0a2cb6d7c4fbd4e,yahoo,invalid,high,yes,random local part
+r054,ygxe17fdq9sulb@aol.com,9a3c1132c14b2226d374c71889178ccc81239846eabae021ddb9e976c0c90296,yahoo,invalid,high,yes,random local part
+r055,qjnm91h58ba7qe@icloud.com,060567b66737bd29b198174e9731eee1dc036e76e613c47c6018b7fcaa1693f0,icloud,invalid,high,yes,random local part
+r056,c2lkl6gw57e62g@icloud.com,14c40e74cf91c42a916985086f499c04caf41194648e8713ed4ec95d035a2872,icloud,invalid,high,yes,random local part
+r057,t20ez6glwvl1db@google.com,dd23c6af0b72106d21aea376775271275729a2a85eb83582bd466f2469ea0b10,google_workspace,invalid,high,yes,random local part
+r058,upoxw0smjmaes1@google.com,26086b61b9f388c0c544a6ca4955fde4570172691a78eb88d27b311f303c8ef8,google_workspace,invalid,high,yes,random local part
+r059,ovchmpzin17td4@stripe.com,0da10f655b708a243d49b3355db31bba63f90472499496ac872b0ba0a1989c11,google_workspace,invalid,high,yes,random local part
+r060,uns50jxlrocz7a@stripe.com,60f5b667272a80474f5867095936b8f74e2780861080ee1ff9760279bd0b70e0,google_workspace,invalid,high,yes,random local part
+r061,c5qa6t1ny57njh@mozilla.org,ee31e43d2c7885698fc3778b503bfa8c4c01706106506edb11b4ffba5048d907,google_workspace,invalid,high,yes,random local part
+r062,qxe2av2ohs3jbs@shopify.com,91fd865e442fdb3f6d757c3bcdf454286477538470d7e8397f4f10532237ced8,google_workspace,invalid,high,yes,random local part
+r063,bj2r55lhm3nyt0@docker.com,84a045cbd197261b8329d4fdba732ff0c084a35932ac9d0cf633646b0dceccb7,google_workspace,invalid,high,yes,random local part
+r064,bga6x7utyfwhsf@digitalocean.com,cff1dbb1bd7963500243b2e8df028dcbf297e620208b59d9ae7fb59969c29442,google_workspace,invalid,high,yes,random local part
+r065,ltof9pb516ptfg@microsoft.com,259c6b025249852afe57d963f2048e76878f07f195592958d17eb3774bf1632d,m365,invalid,high,yes,random local part
+r066,lodeporu3tqpbu@microsoft.com,911c8f917bf718f731e9bb7a2a5f78338c53b01f752b51348aaa4d59cc8b8338,m365,invalid,high,yes,random local part
+r067,s8xbpmvbvydat2@microsoft.com,a45a433cbce7da960e7169c38689b053ebf53221242f09a6e67ff1d56c25d5fb,m365,invalid,high,yes,random local part
+r068,v5ds2dv4h013i1@github.com,fc8c307a90d29f565cd03d4182c74c2bd85207448d3cfe6052114220869303e1,m365,invalid,high,yes,random local part
+r069,yuck29grkw9275@github.com,20775d8b5eda6136199efba867458c054f1a7c6a732cc8d688332a12b056229f,m365,invalid,high,yes,random local part
+r070,i2c5j6dwdyya35@nasa.gov,26c72c4b99782d8adfd135bcac39bcfbd5bacb8673be61f22f8c87380df0cef3,m365,invalid,high,yes,random local part
+r071,nohglq41yh7qk3@ethz.ch,1f0981bcbe1726cb504eafb2e950785d704f0181ed6b79292b4f87a054ec2f22,m365,invalid,high,yes,random local part
+r072,i3n0mc68kxtuo2@unilever.com,42956961e1c688b6df5103fe99890f0d7d0dd913563106f3427d62b6231b2ddc,m365,invalid,high,yes,random local part
+r073,skukax3ah4qbke@philips.com,28ff31a400cfd4c45e2cb56f30d507bb7109616dd2b5c55155492622b705b8f3,m365,invalid,high,yes,random local part
+r074,pvrk74ou8kaz89@sap.com,82d5d8008bde1a2c953068902625c2ebead5ed8b15be88b8d05df4e14d3639c7,m365,invalid,high,yes,random local part
+r075,m4305y7ajzsutu@atlassian.com,4f15d59483e80bb8e90e3426d8cf15d418a982c321d89a6c9a8a19f9327b64f3,gateway_proofpoint,invalid,high,yes,random local part
+r076,ieb65woj4yjyau@okta.com,862524ab16a71ac43be5462ecd446fd196b2992a45ed064b35fe98ce827f4625,gateway_proofpoint,invalid,high,yes,random local part
+r077,xs8479w0u5lr76@dell.com,d59a4f118eb72b334ec15bccaa7f9dfaae60f188c78d28e65e9c9fbfed96ba3b,gateway_proofpoint,invalid,high,yes,random local part
+r078,fqak2kn7ix1yg2@kpmg.com,2305e58a1aab9ac4c9b092b1380f6e907d7e21ab817f881a9233620dd1c5886f,gateway_proofpoint,invalid,high,yes,random local part
+r079,info@h75skwyoy0ne4fh74l.com,f89d1d0f2fb1e7f294503ae3c6d6d9ee0d1e3058ba7e480ee02e3099496900a8,bad_domain,invalid,high,yes,nonexistent domain
+r080,info@ubv81j4kcipi02kz8u.com,a2ba21447ac532c6425d87af84400ac73c0c8d6420e7bed296006fbcd9603712,bad_domain,invalid,high,yes,nonexistent domain
+r081,info@n3hx1i9mhhmfjmrbuy.com,499bc7a71f8555d5f4d0a1aeab0e9a473ed1b1bbb430d848e07d9f6ea1531bf9,bad_domain,invalid,high,yes,nonexistent domain
+r082,info@dicjuijsithc0au63s.com,d2edffd70c9b08ea6bef67c42e4b8e1e5a03429fb3f015f9b5ce0493c51b5bdd,bad_domain,invalid,high,yes,nonexistent domain
+r083,info@i7ioogc1u60vazey5i.com,0ad65ad17aee23266d02d0b96126775e7b2ffaf50fcbcee90e301513cdb41fd8,bad_domain,invalid,high,yes,nonexistent domain
+r084,info@example.com,fb1a4757f83b74e5a87c1554c8689bab12d09674f9e15db366c3636ab452004c,bad_domain,invalid,high,yes,null MX
+r085,john..smith@gmail.com,06635f8ab5fbffc64da8a469ef41a690a5df0723fe446e85a199bd8f794d91cc,syntax,invalid,high,yes,syntax error
+r086,plainaddress,8fc8ec3fc42458acf253cc31a43c1df47817318d0e568aef9b182fbf1239102e,syntax,invalid,high,yes,syntax error
+r087,john@,362279a2324fe93f7b25c5a3a88c655e6c0c9764ea155bfafbe10a587f5b8744,syntax,invalid,high,yes,syntax error
+r088,john smith@gmail.com,ace77b7c1b8d22b7f7fc02361b4d86fc859f9b67e933b878b0cf87cb25c2ee5c,syntax,invalid,high,yes,syntax error
+r089,aut3kibvjgwtjz@gmial.com,ca994d55aa4496f5b9a4d6023567128ba1338e407f4be155f586f64713157ea6,typo_domain,invalid,high,yes,typo domain
+r090,if3pamav3w1s8a@hotmial.com,6070accf80215012eae3045c9ab17caa6b44eff11db9d6ab926d367c64336440,typo_domain,invalid,high,yes,typo domain
+r091,o0fvfmc8guy6bs@yaho.com,88c1c26268ffddd82ab9fbad82561aceb4cc38f6fcfe6472e85122e1d5e1c3fd,typo_domain,invalid,high,yes,typo domain
+r092,vr5fn2f24egtsc@mailinator.com,102fa7caa47cf8a08c61d30fce39395c49846f8660a9e094af68d5cd0139dcdb,disposable,disposable,high,yes,disposable domain
+r093,iu2803fex8uwa4@yopmail.com,e3ac9cf46d40d03d846da307dbba25f9cffe3c29f6010181fcca64443d994eff,disposable,disposable,high,yes,disposable domain
+r094,yi7pb2cvf5yhuk@guerrillamail.com,49666b63810a34f8708711d2b367861e8f52c72e5fb692fe72bb4a866d4fe6b2,disposable,disposable,high,yes,disposable domain
+r095,p0p2qleeiatgdh@sharklasers.com,e70e8d399cf8ed3ac48c9a505f514058f70d45f9766deff85846f83952840c97,disposable,disposable,high,yes,disposable domain
+r096,lxnmar0lzf1203@temp-mail.org,f720ca7ecfa795627b03b855536d19c39a0c1ee0b88295194e0e812d3f1ef447,disposable,disposable,high,yes,disposable domain
+r097,ze3e7nso18kx6k@10minutemail.com,04212c6b3a7963aafb3d5cb09b4ab9748f2ff9b9aae0a7ea2c3a2c6d7875d70d,disposable,disposable,high,yes,disposable domain
+r098,vgjqqcpwnn9hfh@trashmail.com,606653e4ef4c30737f6e0b377c5caf54a6382835db3ffb33d0fb43231f35979d,disposable,disposable,high,yes,disposable domain
+r099,f4j1uvzo3v6bxl@maildrop.cc,a5aa602a8943c16fd02ea396335f9590820dfc6af383a14ff0c0fc31024361e0,disposable,disposable,high,yes,disposable domain
